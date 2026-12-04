@@ -2,17 +2,13 @@
 
 A static single-page site: `index.html` plus `media/`. There's no build step.
 
-## Go live (pick one)
+## Live site
 
-**Netlify (easiest):** sign in at app.netlify.com, open "Add new site → Deploy manually", and drag this `site` folder onto the page.
+https://duaezahraa.github.io/ is hosted on GitHub Pages from the `duaezahraa/duaezahraa.github.io` repository (branch `main`).
 
-**Vercel:** install the CLI (`npm i -g vercel`), then run `vercel` inside this folder and accept the defaults.
+To update it: edit the files, then in GitHub Desktop write a short summary, click **Commit to main** and then **Push origin**. The live site updates in 1 to 2 minutes.
 
-## After it's live (once you know the address)
-
-1. In `index.html`, change `og:image` to the full address, e.g. `https://duaezahra.com/og-image.jpg`. LinkedIn and WhatsApp previews need the full URL.
-2. Add `<link rel="canonical" href="https://YOUR-ADDRESS/">` and `<meta property="og:url" ...>` next to it.
-3. Custom domain: in Netlify or Vercel, open Domains, add the domain, and follow the DNS steps.
+Custom domain later: Repository → Settings → Pages → Custom domain, then follow GitHub's DNS steps. After that, change `duaezahraa.github.io` in `index.html`, `robots.txt` and `sitemap.xml` to the new domain.
 
 ## Adding work
 
