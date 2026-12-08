@@ -6,7 +6,7 @@ A static single-page site: `index.html` plus `media/`. There's no build step.
 
 https://duaezahraa.github.io/ is hosted on GitHub Pages from the `duaezahraa/duaezahraa.github.io` repository (branch `main`).
 
-To update it: edit the files, then in GitHub Desktop write a short summary, click **Commit to main** and then **Push origin**. The live site updates in 1 to 2 minutes.
+To update it: commit the changes, then push from Terminal with a short-lived GitHub token (`git -c credential.helper= push`). The live site updates in 1 to 2 minutes.
 
 Custom domain later: Repository → Settings → Pages → Custom domain, then follow GitHub's DNS steps. After that, change `duaezahraa.github.io` in `index.html`, `robots.txt` and `sitemap.xml` to the new domain.
 
