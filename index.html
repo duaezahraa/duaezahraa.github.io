@@ -22,7 +22,7 @@
 <link rel="preload" as="image" href="media/dua-cutout-2.webp" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&family=Unbounded:wght@500;800;900&family=Manrope:wght@300;400;500;600&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Playfair+Display:wght@400;500&family=Unbounded:wght@500;800;900&family=Manrope:wght@300;400;500;600&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#120A0B;--ink:#F4E8E1;--dim:rgba(244,232,225,.62);--line:rgba(244,232,225,.14);--g1:#8A3A40;--g2:#F6DCCB;--acc:#F08A6C;--tile:#22100F;--tile2:#4A2328;--light:#F6ECE6;--lightink:#2A1214;--glow:#45201F}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -61,27 +61,6 @@ html{scroll-padding-top:var(--navh)}
 .menu-open .menu-btn span::before{transform:translateY(6px) rotate(45deg)}
 .menu-open .menu-btn span::after{transform:translateY(-6px) rotate(-45deg)}
 
-/* ---------- hero ---------- */
-.hero{position:relative;min-height:100vh;min-height:100svh;overflow:hidden;padding:calc(var(--navh) + 20px) clamp(20px,4vw,64px) 0;display:flex;align-items:stretch;
- background:radial-gradient(60% 70% at 74% 62%,rgba(124,42,54,.55),transparent 70%),radial-gradient(40% 50% at 8% 100%,rgba(232,160,170,.10),transparent 70%),linear-gradient(180deg,#140A0C,#1A0C10 60%,#120A0B)}
-.hero::before{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E");opacity:.05;pointer-events:none;mix-blend-mode:overlay}
-.bokeh{position:absolute;left:-60px;bottom:-60px;width:min(480px,50vw);height:260px;pointer-events:none;filter:blur(26px);opacity:.55;
- background:radial-gradient(40px 34px at 20% 40%,#C2606F,transparent),radial-gradient(60px 50px at 45% 70%,#9E3F4E,transparent),radial-gradient(30px 26px at 70% 50%,#D9848F,transparent),radial-gradient(70px 60px at 10% 85%,#B04F5E,transparent);animation:drift 14s ease-in-out infinite alternate}
-@keyframes drift{to{transform:translate(24px,-14px) scale(1.06)}}
-.hero-grid{position:relative;z-index:2;width:100%;max-width:1320px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);grid-template-areas:"head art" "body art";grid-template-rows:auto 1fr;column-gap:40px}
-.hero-head{grid-area:head;align-self:end;padding-top:clamp(30px,9vh,110px)}
-.hero-body{grid-area:body;padding-bottom:54px;display:flex;flex-direction:column}
-.status{display:inline-flex;align-items:center;gap:10px;font-size:12.5px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--cream);border:1px solid var(--line);border-radius:999px;padding:9px 16px;background:rgba(0,0,0,.25);margin-bottom:28px}
-.lede{font-size:clamp(18px,1.65vw,23px);line-height:1.6;font-weight:300;color:rgba(246,231,220,.88);max-width:31ch;margin:28px 0 0}
-.hero-art{grid-area:art;position:relative;min-height:560px;align-self:stretch}
-.arch{position:absolute;left:50%;bottom:0;width:min(78%,430px);height:min(84%,680px);transform:translateX(-46%);border-radius:999px 999px 0 0;background:linear-gradient(180deg,rgba(124,42,54,.75),rgba(78,21,32,.55) 55%,rgba(18,10,11,0));box-shadow:0 0 120px -10px rgba(124,42,54,.6)}
-.arch-line{position:absolute;left:50%;bottom:22%;width:min(78%,430px);height:min(66%,540px);transform:translateX(-62%);border-radius:999px 999px 0 0;border:1px solid rgba(232,160,170,.5);border-bottom:0;-webkit-mask:linear-gradient(180deg,#000 30%,transparent 95%);mask:linear-gradient(180deg,#000 30%,transparent 95%)}
-.hero .me{position:absolute;bottom:0;left:50%;transform:translateX(-50%);height:min(92%,780px);width:auto;max-width:none;z-index:2;-webkit-mask:linear-gradient(180deg,#000 62%,transparent 95%);mask:linear-gradient(180deg,#000 62%,transparent 95%);filter:drop-shadow(0 20px 60px rgba(0,0,0,.45))}
-.hero .rise{opacity:0;transform:translateY(22px);animation:rise 1s cubic-bezier(.2,.7,.2,1) forwards}
-@keyframes rise{to{opacity:1;transform:none}}
-.hero .me.rise{transform:translate(-50%,22px);animation-name:riseMe}
-@keyframes riseMe{to{opacity:1;transform:translate(-50%,0)}}
-
 @media(max-width:1100px){.nav-links{gap:22px}}
 @media(max-width:960px){
  .menu-btn{display:grid}
@@ -94,24 +73,12 @@ html{scroll-padding-top:var(--navh)}
  .menu-open .nav-links{opacity:1;transform:none;pointer-events:auto}
  .menu-open.topnav{background:rgba(18,10,11,.92);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
 }
-@media(max-width:860px){
- .hero{padding-top:calc(var(--navh) + 8px)}
- .hero-grid{grid-template-columns:1fr;grid-template-areas:"head" "art" "body";grid-template-rows:auto auto auto}
- .hero-head{padding-top:18px}
- .hero-art{min-height:0;height:min(112vw,560px);margin-top:12px}
- .arch{width:min(70%,380px);height:92%;transform:translateX(-50%)}
- .arch-line{width:min(70%,380px);height:74%;bottom:20%;transform:translateX(-60%)}
- .hero .me{height:100%}
- .hero-body{padding-bottom:56px;margin-top:-6px;position:relative;z-index:3}
- .lede{max-width:none;margin-top:0}
-}
 @media(max-width:520px){
  .nav-social a{width:36px;height:36px}.nav-social svg{width:18px;height:18px}
  .menu-btn{width:40px;height:40px}
- .status{font-size:12px;letter-spacing:.12em;margin-bottom:22px}
 }
 @media(max-width:380px){.nav-social{gap:0}.nav-social a{width:34px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero .rise{animation:none;opacity:1;transform:none}.hero .me.rise{transform:translateX(-50%)}.bokeh{animation:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 
 .strip{padding:80px 0 40px;overflow:hidden}
@@ -318,14 +285,6 @@ section.skills{padding-top:40px}
 @media(max-width:700px){.dk-stage{--w:210px;margin:0 -24px}.square .dk-stage{--w:240px}.deck.all .dk-stage{grid-template-columns:repeat(3,1fr);gap:8px}.deck.all .dk{border-radius:12px}}
 @media(max-width:1000px){.square .dk-stage{--w:300px}.sk-grid{grid-template-columns:1fr}}
 @media(max-width:700px){.square .dk-stage{--w:240px}}
-.status{border:0;background:none;padding:0;color:rgba(246,231,220,.7);margin-bottom:26px}
-.title{font-family:var(--serif);font-weight:400;text-transform:none;font-size:clamp(50px,7vw,112px);line-height:1.02;letter-spacing:-.025em;color:var(--cream)}
-.title em{display:block;font-style:normal;background:linear-gradient(180deg,#F2B8C0,#D98290);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.08em}
-.creds{margin-top:26px;font-size:15px;color:var(--blush)}
-.sign{position:absolute;left:50%;bottom:7%;z-index:3;transform:translateX(-50%) rotate(-5deg);font-size:clamp(60px,5.7vw,90px);line-height:.9;color:var(--cream);white-space:nowrap;text-shadow:0 2px 26px rgba(18,10,11,.85)}
-.hero .sign.rise{transform:translateX(-50%) rotate(-5deg);animation-name:sign}
-@keyframes sign{from{clip-path:inset(-40% 100% -40% -10%);opacity:1}to{clip-path:inset(-40% -10% -40% -10%);opacity:1}}
-.sign svg{display:block;width:78%;margin:-.06em auto 0;color:var(--blush)}
 .cv{position:relative;display:block;width:250px;height:196px;margin:34px 0 0;color:var(--cream);text-decoration:none}
 .cv span{position:absolute}
 .cv-back{left:0;right:0;bottom:0;height:128px;border-radius:6px 18px 18px 18px;background:#3A1118}
@@ -337,10 +296,35 @@ section.skills{padding-top:40px}
 .cv-front b{font:400 21px var(--serif)}
 .cv:hover .cv-sheet,.cv:focus-visible .cv-sheet{transform:translateY(-26px) rotate(1.5deg)}
 .cv:hover .cv-front,.cv:focus-visible .cv-front{transform:perspective(600px) rotateX(-14deg)}
-@media(max-width:860px){.hero-head{text-align:center}.hero-body{text-align:center;align-items:center;margin-top:0;padding-top:20px}.sign{bottom:2%;font-size:clamp(52px,15vw,84px)}.creds{margin-top:18px}.lede{max-width:36ch}}
-@media(max-width:520px){.title{font-size:clamp(42px,13.4vw,62px)}.status{margin-bottom:18px}}
 @media(max-width:800px){.cv{margin:26px auto 0}}
-@media(prefers-reduced-motion:reduce){.hero .sign.rise{animation:none;transform:translateX(-50%) rotate(-5deg)}.cv-sheet,.cv-front{transition:none}}
+@media(prefers-reduced-motion:reduce){.cv-sheet,.cv-front{transition:none}}
+/* ---------- opening screen: an arcade of arches, Dua in the middle and the work on either side ---------- */
+.hero{--H:min(57svh,560px);position:relative;overflow:hidden;min-height:calc(100svh - 74px);padding:calc(var(--navh) + 14px) 20px 34px;display:flex;flex-direction:column;justify-content:center;background:radial-gradient(46% 52% at 50% 40%,rgba(124,42,54,.5),transparent 72%),linear-gradient(180deg,#140A0C,#120A0B)}
+.arcade{position:relative;height:var(--H);width:100%;max-width:1400px;margin:0 auto;-webkit-mask:linear-gradient(90deg,transparent,#000 13%,#000 87%,transparent);mask:linear-gradient(90deg,transparent,#000 13%,#000 87%,transparent)}
+.arc{position:absolute;bottom:0;left:50%;width:calc(var(--H)*var(--w));height:calc(var(--H)*var(--h));margin-left:calc(var(--H)*var(--x) - var(--H)*var(--w)/2);border-radius:999px 999px 0 0;overflow:hidden;opacity:0;animation:arcIn 1.1s cubic-bezier(.2,.7,.2,1) var(--d) forwards;-webkit-mask:linear-gradient(180deg,#000 45%,transparent 96%);mask:linear-gradient(180deg,#000 45%,transparent 96%)}
+.arc.l1,.arc.r1{--w:.46;--h:.74;--d:.35s}.arc.l2,.arc.r2{--w:.38;--h:.56;--d:.55s}
+.arc.l1{--x:-.64}.arc.r1{--x:.64}.arc.l2{--x:-1.11}.arc.r2{--x:1.11}
+.arc img{display:block;width:100%;height:100%;object-fit:cover;filter:brightness(.5) saturate(.75);transition:filter .5s,transform .8s cubic-bezier(.2,.7,.2,1)}
+.arc span{position:absolute;left:0;right:0;top:46%;text-align:center;font-family:"Instrument Serif",serif;font-style:italic;font-size:22px;color:var(--cream);opacity:0;transform:translateY(8px);transition:.4s}
+.arc:hover img,.arc:focus-visible img{filter:brightness(.72);transform:scale(1.05)}
+.arc:hover span,.arc:focus-visible span{opacity:1;transform:none}
+@keyframes arcIn{from{opacity:0;transform:translateY(46px)}to{opacity:1;transform:none}}
+.arc-me{position:absolute;bottom:0;left:50%;width:calc(var(--H)*.68);height:100%;margin-left:calc(var(--H)*-.34);-webkit-mask:linear-gradient(180deg,#000 56%,transparent 94%);mask:linear-gradient(180deg,#000 56%,transparent 94%);animation:arcIn 1.1s cubic-bezier(.2,.7,.2,1) .1s backwards}
+.arc-me i{position:absolute;inset:9% 0 0;border-radius:999px 999px 0 0;background:linear-gradient(180deg,#7C2A36,#3A1118 75%);box-shadow:0 0 0 1px rgba(246,220,203,.16),0 0 90px -10px rgba(124,42,54,.9)}
+.arc-me img{position:absolute;left:50%;bottom:-16%;height:114%;width:auto;transform:translateX(-50%)}
+.sign{position:absolute;left:50%;top:30%;margin-left:calc(var(--H)*.2);font-size:calc(var(--H)*.145);line-height:1;color:var(--cream);transform:rotate(-7deg);white-space:nowrap;text-shadow:0 2px 18px rgba(18,10,11,.9);animation:signIn 1.5s ease 1.1s backwards}
+@keyframes signIn{from{clip-path:inset(-40% 100% -40% -10%)}to{clip-path:inset(-40% -10% -40% -10%)}}
+.hero-copy{position:relative;z-index:2;text-align:center;margin-top:calc(var(--H)*-.13);animation:arcIn 1s cubic-bezier(.2,.7,.2,1) .7s backwards}
+.title{font-family:"Instrument Serif",Georgia,serif;font-weight:400;text-transform:none;font-size:clamp(40px,6.4vw,70px);line-height:1.04;letter-spacing:-.015em;color:var(--cream)}
+.title em{color:#EDB1B9}.title span{white-space:nowrap}
+.lede{max-width:60ch;margin:16px auto 0;font-size:clamp(15px,1.2vw,17.5px);line-height:1.65;font-weight:400;color:rgba(246,231,220,.76);text-wrap:balance}
+.creds{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 30px;margin-top:20px;font-size:13.5px;color:rgba(246,231,220,.62)}
+.status{display:inline-flex;align-items:center;gap:10px}
+.strip{padding-top:0}
+.sign-sm{display:none}
+@media(max-width:1000px){.sign{display:none}.sign-sm{display:block;font-size:52px;line-height:1;margin:14px 0 2px;color:var(--cream);transform:rotate(-4deg)}}
+@media(max-width:700px){.hero{--H:min(45svh,420px);padding-bottom:26px;padding-left:18px;padding-right:18px}.arcade{width:calc(100% + 36px);margin:0 -18px}.title{font-size:clamp(39px,11.4vw,52px)}.title span{display:block}.sign-sm{font-size:40px;margin-top:8px}.lede{margin-top:8px;max-width:30ch;font-size:14.5px;line-height:1.55}.creds{flex-direction:column;align-items:center;font-size:13px;gap:4px;margin-top:12px}}
+@media(prefers-reduced-motion:reduce){.arc,.arc-me,.sign,.hero-copy{animation:none;opacity:1}}
 </style>
 </head>
 <body>
@@ -357,27 +341,24 @@ section.skills{padding-top:40px}
 
 <main>
 <header class="hero" id="top">
-  <div class="bokeh" aria-hidden="true"></div>
-  <div class="hero-grid">
-    <div class="hero-head">
-      <p class="status rise" style="animation-delay:.05s"><i></i>Open to marketing roles</p>
-      <h1 class="title rise" style="animation-delay:.2s">Marketing <em>&amp; Creative</em> Strategist</h1>
-    </div>
-    <div class="hero-body">
-      <p class="lede rise" style="animation-delay:.4s">Turning ideas into impact through strategic marketing, creative storytelling and data-driven growth.</p>
-      <p class="creds rise" style="animation-delay:.55s">Mass Communication graduate, NUST</p>
-    </div>
-    <div class="hero-art" aria-hidden="false">
-      <div class="arch-line" aria-hidden="true"></div>
-      <div class="arch" aria-hidden="true"></div>
-      <img class="me rise" style="animation-delay:.2s" src="media/dua-cutout-2.webp" alt="Dua-e-Zahra" width="1180" height="1560" fetchpriority="high" decoding="async">
-      <p class="script sign rise" style="animation-delay:.8s">Dua-e-Zahra<svg viewBox="0 0 300 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 17C70 5 170 3 294 9c-60 0-120 4-160 11"/></svg></p>
-    </div>
+  <div class="arcade">
+    <a class="arc l2" href="#rapidev" aria-label="See my Rapidev work"><img src="media/rapidev/arch.webp" alt="" decoding="async"><span>Rapidev</span></a>
+    <a class="arc l1" href="#savvital" aria-label="See my Savvital work"><img src="media/savvital/knock.webp" alt="" decoding="async"><span>Savvital</span></a>
+    <a class="arc r1" href="#aio" aria-label="See my AIO work"><img src="media/aio/flights-tasting.webp" alt="" decoding="async"><span>AIO</span></a>
+    <a class="arc r2" href="#documentary" aria-label="See my Documentary work"><img src="media/b/doc-dome.webp" alt="" decoding="async"><span>Documentary</span></a>
+    <div class="arc-me"><i aria-hidden="true"></i><img src="media/dua-cutout-2.webp" alt="Dua-e-Zahra" width="1180" height="1560" fetchpriority="high" decoding="async"></div>
+    <p class="script sign">Dua-e-Zahra</p>
+  </div>
+  <div class="hero-copy">
+    <h1 class="title">Marketing <em>&amp;</em> <span>Creative <em>Strategist</em></span></h1>
+    <p class="script sign-sm" aria-hidden="true">Dua-e-Zahra</p>
+    <p class="lede">Turning ideas into impact through strategic marketing, creative storytelling and data-driven growth.</p>
+    <p class="creds"><span class="status"><i></i>Open to marketing roles</span><span>Mass Communication graduate, NUST</span></p>
   </div>
 </header>
 
 <div class="strip" aria-label="Selected work and highlights">
-  <div class="row"><div class="thumb" style="background-image:url(media/b/doc-dome.webp)"></div><div class="thumb" style="background-image:url(media/b/rootstock.webp)"></div><div class="thumb" style="background-image:url(media/b/doc-elder.webp)"></div><div class="thumb" style="background-image:url(media/b/rap-greenwash.webp)"></div><div class="thumb" style="background-image:url(media/b/caffe-riace.webp)"></div><div class="thumb" style="background-image:url(media/b/doc-prayer.webp)"></div><div class="thumb" style="background-image:url(media/b/rap-clarity.webp)"></div><div class="thumb" style="background-image:url(media/b/doc-elders.webp)"></div><div class="thumb" style="background-image:url(media/b/duckhorn.webp)"></div><div class="thumb" style="background-image:url(media/b/rap-children.webp)"></div><div class="thumb" style="background-image:url(media/b/doc-caretaker.webp)"></div><div class="thumb" style="background-image:url(media/b/rap-osint.webp)"></div><div class="thumb" style="background-image:url(media/b/doc-smile.webp)"></div><div class="thumb" style="background-image:url(media/b/rap-brain.webp)"></div><div class="thumb" style="background-image:url(media/b/doc-dome.webp)"></div><div class="thumb" style="background-image:url(media/b/rootstock.webp)"></div><div class="thumb" style="background-image:url(media/b/doc-elder.webp)"></div><div class="thumb" style="background-image:url(media/b/rap-greenwash.webp)"></div><div class="thumb" style="background-image:url(media/b/caffe-riace.webp)"></div><div class="thumb" style="background-image:url(media/b/doc-prayer.webp)"></div><div class="thumb" style="background-image:url(media/b/rap-clarity.webp)"></div><div class="thumb" style="background-image:url(media/b/doc-elders.webp)"></div><div class="thumb" style="background-image:url(media/b/duckhorn.webp)"></div><div class="thumb" style="background-image:url(media/b/rap-children.webp)"></div><div class="thumb" style="background-image:url(media/b/doc-caretaker.webp)"></div><div class="thumb" style="background-image:url(media/b/rap-osint.webp)"></div><div class="thumb" style="background-image:url(media/b/doc-smile.webp)"></div><div class="thumb" style="background-image:url(media/b/rap-brain.webp)"></div></div>
+  <div class="row"><div class="thumb" style="background-image:url(media/b/doc-dome.webp)"></div><div class="thumb" style="background-image:url(media/aio/riace-dining.webp)"></div><div class="thumb" style="background-image:url(media/b/doc-elder.webp)"></div><div class="thumb" style="background-image:url(media/b/rap-greenwash.webp)"></div><div class="thumb" style="background-image:url(media/aio/riace-wine.webp)"></div><div class="thumb" style="background-image:url(media/b/doc-prayer.webp)"></div><div class="thumb" style="background-image:url(media/b/rap-clarity.webp)"></div><div class="thumb" style="background-image:url(media/b/doc-elders.webp)"></div><div class="thumb" style="background-image:url(media/aio/lg-bread.webp)"></div><div class="thumb" style="background-image:url(media/b/rap-children.webp)"></div><div class="thumb" style="background-image:url(media/b/doc-caretaker.webp)"></div><div class="thumb" style="background-image:url(media/b/rap-osint.webp)"></div><div class="thumb" style="background-image:url(media/b/doc-smile.webp)"></div><div class="thumb" style="background-image:url(media/b/rap-brain.webp)"></div><div class="thumb" style="background-image:url(media/b/doc-dome.webp)"></div><div class="thumb" style="background-image:url(media/aio/riace-dining.webp)"></div><div class="thumb" style="background-image:url(media/b/doc-elder.webp)"></div><div class="thumb" style="background-image:url(media/b/rap-greenwash.webp)"></div><div class="thumb" style="background-image:url(media/aio/riace-wine.webp)"></div><div class="thumb" style="background-image:url(media/b/doc-prayer.webp)"></div><div class="thumb" style="background-image:url(media/b/rap-clarity.webp)"></div><div class="thumb" style="background-image:url(media/b/doc-elders.webp)"></div><div class="thumb" style="background-image:url(media/aio/lg-bread.webp)"></div><div class="thumb" style="background-image:url(media/b/rap-children.webp)"></div><div class="thumb" style="background-image:url(media/b/doc-caretaker.webp)"></div><div class="thumb" style="background-image:url(media/b/rap-osint.webp)"></div><div class="thumb" style="background-image:url(media/b/doc-smile.webp)"></div><div class="thumb" style="background-image:url(media/b/rap-brain.webp)"></div></div>
   <div class="row rev">
     <div class="stat"><b>16.4K</b><p>views on the "Trust Fall" culture reel</p></div>
     <div class="stat"><b>93%</b><p>of its viewers were non-followers</p></div>
