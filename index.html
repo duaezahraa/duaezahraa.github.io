@@ -44,9 +44,7 @@ h1,h2{font-family:Unbounded,system-ui,sans-serif;font-weight:900;text-transform:
 html{scroll-padding-top:var(--navh)}
 .topnav{position:fixed;top:0;left:0;right:0;z-index:60;height:var(--navh);display:flex;align-items:center;gap:28px;padding:0 clamp(20px,4vw,64px);transition:background .4s,border-color .4s,height .4s;border-bottom:1px solid transparent}
 .topnav.scrolled{background:rgba(18,10,11,.82);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom-color:var(--line);--navh:66px}
-.brand{font-family:var(--serif);font-size:24px;color:var(--cream);text-decoration:none;white-space:nowrap;letter-spacing:-.01em}
-.brand-line{width:110px;height:1px;background:linear-gradient(90deg,rgba(232,160,170,.7),transparent);flex:none}
-.nav-links{display:flex;gap:clamp(18px,3vw,44px);margin:0 auto}
+.nav-links{display:flex;gap:clamp(18px,3vw,44px);margin:0 auto 0 0}
 .nav-links a{position:relative;color:var(--cream);text-decoration:none;font-size:15px;font-weight:400;opacity:.86;padding:6px 0;transition:opacity .25s,color .25s}
 .nav-links a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--blush);transform:scaleX(0);transform-origin:left;transition:transform .35s}
 .nav-links a:hover,.nav-links a.active{opacity:1;color:var(--blush)}
@@ -74,43 +72,17 @@ html{scroll-padding-top:var(--navh)}
 .hero-head{grid-area:head;align-self:end;padding-top:clamp(30px,9vh,110px)}
 .hero-body{grid-area:body;padding-bottom:54px;display:flex;flex-direction:column}
 .status{display:inline-flex;align-items:center;gap:10px;font-size:12.5px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--cream);border:1px solid var(--line);border-radius:999px;padding:9px 16px;background:rgba(0,0,0,.25);margin-bottom:28px}
-.kicker{font-size:13px;font-weight:500;letter-spacing:.34em;text-transform:uppercase;color:var(--blush)}
-.name{font-family:var(--serif);font-weight:400;font-size:clamp(52px,7.4vw,118px);line-height:1;letter-spacing:-.02em;margin:16px 0 0;color:var(--cream);text-transform:none;position:relative;display:inline-block;white-space:nowrap}
-.name em{font-style:normal;background:linear-gradient(180deg,#F2B8C0,#D98290);-webkit-background-clip:text;background-clip:text;color:transparent}
-.name .spark{position:absolute;top:-.12em;right:-.42em;width:.32em;height:.32em;color:var(--blush);animation:twinkle 3.4s ease-in-out infinite}
-@keyframes twinkle{50%{transform:scale(.7) rotate(25deg);opacity:.6}}
 .lede{font-size:clamp(18px,1.65vw,23px);line-height:1.6;font-weight:300;color:rgba(246,231,220,.88);max-width:31ch;margin:28px 0 0}
-.lede em{font-style:normal;color:var(--blush);font-weight:500}
-.hero-btns{display:flex;flex-wrap:wrap;gap:14px;margin-top:38px}
-.btn{display:inline-flex;align-items:center;gap:14px;padding:16px 30px;border-radius:999px;font-size:15px;font-weight:500;text-decoration:none;color:var(--cream);border:1.5px solid var(--blush);transition:background .3s,color .3s,transform .3s,box-shadow .3s}
-.btn svg{width:18px;height:18px;transition:transform .3s}
-.btn:hover{background:var(--blush);color:#1A0C10;transform:translateY(-2px);box-shadow:0 14px 34px -14px var(--blush)}
-.btn:hover svg{transform:translateX(4px)}
-.btn.ghost{border-color:var(--line)}
-.btn.ghost:hover{background:rgba(246,231,220,.08);color:var(--cream);border-color:var(--cream);box-shadow:none}
-.btn.ghost:hover svg{transform:translateY(2px)}
-.creds{margin-top:auto;padding-top:48px;display:flex;align-items:center;gap:16px;font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;color:rgba(246,231,220,.82)}
-.creds::before{content:"";width:1px;height:40px;background:var(--blush);opacity:.7;flex:none}
-.creds b{font-weight:400;color:var(--blush)}
 .hero-art{grid-area:art;position:relative;min-height:560px;align-self:stretch}
 .arch{position:absolute;left:50%;bottom:0;width:min(78%,430px);height:min(84%,680px);transform:translateX(-46%);border-radius:999px 999px 0 0;background:linear-gradient(180deg,rgba(124,42,54,.75),rgba(78,21,32,.55) 55%,rgba(18,10,11,0));box-shadow:0 0 120px -10px rgba(124,42,54,.6)}
 .arch-line{position:absolute;left:50%;bottom:22%;width:min(78%,430px);height:min(66%,540px);transform:translateX(-62%);border-radius:999px 999px 0 0;border:1px solid rgba(232,160,170,.5);border-bottom:0;-webkit-mask:linear-gradient(180deg,#000 30%,transparent 95%);mask:linear-gradient(180deg,#000 30%,transparent 95%)}
-.hero .me{position:absolute;bottom:0;left:50%;transform:translateX(-50%);height:min(92%,780px);width:auto;max-width:none;z-index:2;-webkit-mask:linear-gradient(180deg,#000 80%,transparent 99%);mask:linear-gradient(180deg,#000 80%,transparent 99%);filter:drop-shadow(0 20px 60px rgba(0,0,0,.45))}
-.hero-script{position:absolute;right:-6px;top:20%;z-index:3;font-size:clamp(38px,3.4vw,54px);color:var(--cream);transform:rotate(-9deg);text-align:center;opacity:.92}
-.hero-script svg{display:block;width:120px;margin:-4px auto 0;color:var(--blush)}
-.scroll-cue{position:absolute;right:clamp(20px,4vw,64px);bottom:120px;z-index:4;display:flex;flex-direction:column;align-items:center;gap:12px;color:var(--cream);text-decoration:none;font-size:12.5px;letter-spacing:.3em;text-transform:uppercase}
-.scroll-cue span{writing-mode:vertical-rl;opacity:.75}
-.scroll-cue::before{content:"";width:1px;height:26px;background:var(--cream);opacity:.45;order:1}
-.scroll-cue i{order:2;width:44px;height:44px;border-radius:50%;border:1px solid rgba(246,231,220,.55);display:grid;place-items:center;transition:background .3s,transform .3s}
-.scroll-cue i svg{width:16px;height:16px;animation:nudge 2s ease-in-out infinite}
-.scroll-cue:hover i{background:rgba(232,160,170,.15);transform:translateY(3px)}
-@keyframes nudge{50%{transform:translateY(3px)}}
+.hero .me{position:absolute;bottom:0;left:50%;transform:translateX(-50%);height:min(92%,780px);width:auto;max-width:none;z-index:2;-webkit-mask:linear-gradient(180deg,#000 62%,transparent 95%);mask:linear-gradient(180deg,#000 62%,transparent 95%);filter:drop-shadow(0 20px 60px rgba(0,0,0,.45))}
 .hero .rise{opacity:0;transform:translateY(22px);animation:rise 1s cubic-bezier(.2,.7,.2,1) forwards}
 @keyframes rise{to{opacity:1;transform:none}}
 .hero .me.rise{transform:translate(-50%,22px);animation-name:riseMe}
 @keyframes riseMe{to{opacity:1;transform:translate(-50%,0)}}
 
-@media(max-width:1100px){.brand-line{display:none}.nav-links{gap:22px}.hero-script{right:-20px}}
+@media(max-width:1100px){.nav-links{gap:22px}}
 @media(max-width:960px){
  .menu-btn{display:grid}
  .topnav{gap:10px}
@@ -130,28 +102,16 @@ html{scroll-padding-top:var(--navh)}
  .arch{width:min(70%,380px);height:92%;transform:translateX(-50%)}
  .arch-line{width:min(70%,380px);height:74%;bottom:20%;transform:translateX(-60%)}
  .hero .me{height:100%}
- .hero-script{right:0;top:12%;font-size:34px}
- .hero-script svg{width:84px}
  .hero-body{padding-bottom:56px;margin-top:-6px;position:relative;z-index:3}
  .lede{max-width:none;margin-top:0}
- .creds{padding-top:34px}
- .scroll-cue{display:none}
 }
 @media(max-width:520px){
- .brand{font-size:21px}
  .nav-social a{width:36px;height:36px}.nav-social svg{width:18px;height:18px}
  .menu-btn{width:40px;height:40px}
  .status{font-size:12px;letter-spacing:.12em;margin-bottom:22px}
- .kicker{font-size:12px;letter-spacing:.22em}
- .name{font-size:clamp(44px,13.6vw,66px)}
- .hero-btns{gap:10px;margin-top:30px}
- .btn{padding:14px 22px;font-size:14.5px;gap:10px}
- .creds{font-size:12px;letter-spacing:.1em;gap:12px;flex-wrap:wrap}
- .creds::before{height:34px}
- .hero-script{font-size:30px;right:-4px;top:8%}
 }
-@media(max-width:380px){.nav-social{gap:0}.nav-social a{width:34px}.brand{font-size:19px}.btn{padding:13px 18px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero .rise{animation:none;opacity:1;transform:none}.hero .me.rise{transform:translateX(-50%)}.bokeh,.name .spark,.scroll-cue i svg{animation:none}}
+@media(max-width:380px){.nav-social{gap:0}.nav-social a{width:34px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero .rise{animation:none;opacity:1;transform:none}.hero .me.rise{transform:translateX(-50%)}.bokeh{animation:none}}
 
 
 .strip{padding:80px 0 40px;overflow:hidden}
@@ -241,7 +201,6 @@ section.contact .c-left h2{font-size:clamp(36px,4.1vw,60px)}
 .c-row em{font-style:normal;font-size:20px;transition:transform .3s}
 a.c-row:hover{padding-left:14px;color:var(--acc)}a.c-row:hover em{transform:translate(4px,-4px)}
 .c-row.static{border-bottom:0}
-.c-cv{margin-top:14px}
 footer a{color:var(--dim);text-decoration:none}footer a:hover{color:var(--acc)}
 .chat-fab{position:fixed;right:22px;bottom:22px;z-index:70;width:58px;height:58px;border-radius:50%;border:1px solid var(--g2);background:linear-gradient(135deg,var(--tile2),var(--g1));color:var(--ink);display:grid;place-items:center;cursor:pointer;box-shadow:0 12px 30px -10px var(--acc);transition:transform .3s}
 .chat-fab:hover{transform:scale(1.08)}
@@ -359,13 +318,35 @@ section.skills{padding-top:40px}
 @media(max-width:700px){.dk-stage{--w:210px;margin:0 -24px}.square .dk-stage{--w:240px}.deck.all .dk-stage{grid-template-columns:repeat(3,1fr);gap:8px}.deck.all .dk{border-radius:12px}}
 @media(max-width:1000px){.square .dk-stage{--w:300px}.sk-grid{grid-template-columns:1fr}}
 @media(max-width:700px){.square .dk-stage{--w:240px}}
+.status{border:0;background:none;padding:0;color:rgba(246,231,220,.7);margin-bottom:26px}
+.title{font-family:var(--serif);font-weight:400;text-transform:none;font-size:clamp(50px,7vw,112px);line-height:1.02;letter-spacing:-.025em;color:var(--cream)}
+.title em{display:block;font-style:normal;background:linear-gradient(180deg,#F2B8C0,#D98290);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.08em}
+.creds{margin-top:26px;font-size:15px;color:var(--blush)}
+.sign{position:absolute;left:50%;bottom:7%;z-index:3;transform:translateX(-50%) rotate(-5deg);font-size:clamp(60px,5.7vw,90px);line-height:.9;color:var(--cream);white-space:nowrap;text-shadow:0 2px 26px rgba(18,10,11,.85)}
+.hero .sign.rise{transform:translateX(-50%) rotate(-5deg);animation-name:sign}
+@keyframes sign{from{clip-path:inset(-40% 100% -40% -10%);opacity:1}to{clip-path:inset(-40% -10% -40% -10%);opacity:1}}
+.sign svg{display:block;width:78%;margin:-.06em auto 0;color:var(--blush)}
+.cv{position:relative;display:block;width:250px;height:196px;margin:34px 0 0;color:var(--cream);text-decoration:none}
+.cv span{position:absolute}
+.cv-back{left:0;right:0;bottom:0;height:128px;border-radius:6px 18px 18px 18px;background:#3A1118}
+.cv-back::before{content:"";position:absolute;left:0;top:-14px;width:92px;height:20px;border-radius:10px 12px 0 0;background:inherit}
+.cv-sheet{left:22px;right:22px;top:14px;height:168px;padding:18px 18px 0;border-radius:6px;background:#F6ECE6;color:#2A1214;transform:rotate(-2deg);transition:transform .5s cubic-bezier(.2,.7,.2,1);box-shadow:0 10px 24px -14px #000}
+.cv-sheet b{display:block;font:500 17px var(--serif)}.cv-sheet small{display:block;font-size:9.5px;color:#7C2A36;margin:2px 0 12px}
+.cv-sheet u{display:block;height:3px;border-radius:3px;background:rgba(42,18,20,.16);margin-bottom:8px}.cv-sheet u:nth-of-type(even){width:72%}
+.cv-front{left:0;right:0;bottom:0;height:92px;padding:0 20px 18px;border-radius:14px 14px 18px 18px;display:flex;align-items:flex-end;justify-content:space-between;background:linear-gradient(160deg,#8A3A40,#4E1520);box-shadow:0 -8px 20px -12px rgba(0,0,0,.6);transform-origin:bottom;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.cv-front b{font:400 21px var(--serif)}
+.cv:hover .cv-sheet,.cv:focus-visible .cv-sheet{transform:translateY(-26px) rotate(1.5deg)}
+.cv:hover .cv-front,.cv:focus-visible .cv-front{transform:perspective(600px) rotateX(-14deg)}
+@media(max-width:860px){.hero-head{text-align:center}.hero-body{text-align:center;align-items:center;margin-top:0;padding-top:20px}.sign{bottom:2%;font-size:clamp(52px,15vw,84px)}.creds{margin-top:18px}.lede{max-width:36ch}}
+@media(max-width:520px){.title{font-size:clamp(42px,13.4vw,62px)}.status{margin-bottom:18px}}
+@media(max-width:800px){.cv{margin:26px auto 0}}
+@media(prefers-reduced-motion:reduce){.hero .sign.rise{animation:none;transform:translateX(-50%) rotate(-5deg)}.cv-sheet,.cv-front{transition:none}}
 </style>
 </head>
 <body>
 
 
 <nav class="topnav" id="topnav" aria-label="Main">
-  <a class="brand" href="#top">Dua-e-Zahra</a><span class="brand-line" aria-hidden="true"></span>
   <div class="nav-links" id="navLinks"><a href="#about">About</a><a href="#work">Work</a><a href="#skills">Skills</a><a href="#contact">Let's Connect</a></div>
   <div class="nav-social">
     <a href="https://www.linkedin.com/in/dua-e-zahra-/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.5 4.77 5.75V21h-4v-5.2c0-1.24-.02-2.84-1.73-2.84-1.73 0-2 1.35-2 2.75V21h-4z"/></svg></a>
@@ -380,29 +361,23 @@ section.skills{padding-top:40px}
   <div class="hero-grid">
     <div class="hero-head">
       <p class="status rise" style="animation-delay:.05s"><i></i>Open to marketing roles</p>
-      <p class="kicker rise" style="animation-delay:.15s">Marketing &amp; Creative Strategist</p>
-      <h1 class="name rise" style="animation-delay:.25s">Dua-e-<em>Zahra</em><svg class="spark" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c.6 6.4 5.6 11.4 12 12-6.4.6-11.4 5.6-12 12-.6-6.4-5.6-11.4-12-12C6.4 11.4 11.4 6.4 12 0z"/></svg></h1>
+      <h1 class="title rise" style="animation-delay:.2s">Marketing <em>&amp; Creative</em> Strategist</h1>
     </div>
     <div class="hero-body">
-      <p class="lede rise" style="animation-delay:.4s">Turning ideas into impact through strategic <em>marketing</em>, creative <em>storytelling</em>, and data-driven <em>growth</em>.</p>
-      <div class="hero-btns rise" style="animation-delay:.52s">
-        <a class="btn" href="#work">Explore My Work <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
-        <a class="btn ghost" href="cv/Dua-e-Zahra-CV.pdf" download>Download CV <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg></a>
-      </div>
-      <p class="creds rise" style="animation-delay:.64s"><span>NUST Graduate <b>·</b> Marketing Enthusiast <b>·</b> Content Creator</span></p>
+      <p class="lede rise" style="animation-delay:.4s">Turning ideas into impact through strategic marketing, creative storytelling and data-driven growth.</p>
+      <p class="creds rise" style="animation-delay:.55s">Mass Communication graduate, NUST</p>
     </div>
     <div class="hero-art" aria-hidden="false">
       <div class="arch-line" aria-hidden="true"></div>
       <div class="arch" aria-hidden="true"></div>
       <img class="me rise" style="animation-delay:.2s" src="media/dua-cutout-2.webp" alt="Dua-e-Zahra" width="1180" height="1560" fetchpriority="high" decoding="async">
-      <span class="script hero-script rise" style="animation-delay:.8s" aria-hidden="true">from idea<br>to impact<svg viewBox="0 0 120 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M4 18c30-10 70-14 112-8M96 4l20 6-16 12"/></svg></span>
+      <p class="script sign rise" style="animation-delay:.8s">Dua-e-Zahra<svg viewBox="0 0 300 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 17C70 5 170 3 294 9c-60 0-120 4-160 11"/></svg></p>
     </div>
   </div>
-  <a class="scroll-cue" href="#about" aria-label="Scroll to About"><span>Scroll</span><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></i></a>
 </header>
 
 <div class="strip" aria-label="Selected work and highlights">
-  <div class="row"><div class="thumb" style="background-image:url(media/b/doc-dome.webp)"></div><div class="thumb" style="background-image:url(media/b/rootstock.webp)"></div><div class="thumb" style="background-image:url(media/b/doc-elder.webp)"></div><div class="thumb" style="background-image:url(media/b/rap-greenwash.webp)"></div><div class="thumb" style="background-image:url(media/b/caffe-riace.webp)"></div><div class="thumb" style="background-image:url(media/b/doc-prayer.webp)"></div><div class="thumb" style="background-image:url(media/b/rap-clarity.webp)"></div><div class="thumb" style="background-image:url(media/b/doc-elders.webp)"></div><div class="thumb" style="background-image:url(media/b/duckhorn.webp)"></div><div class="thumb" style="background-image:url(media/b/rap-children.webp)"></div><div class="thumb" style="background-image:url(media/b/doc-caretaker.webp)"></div><div class="thumb" style="background-image:url(media/b/rap-osint.webp)"></div><div class="thumb" style="background-image:url(media/b/doc-smile.webp)"></div><div class="thumb" style="background-image:url(media/b/rap-brain.webp)"></div><div class="thumb" style="background-image:url(media/b/doc-dome.webp)"></div><div class="thumb" style="background-image:url(media/b/rootstock.webp)"></div><div class="thumb" style="background-image:url(media/b/doc-elder.webp)"></div><div class="thumb" style="background-image:url(media/b/rap-greenwash.webp)"></div><div class="thumb" style="background-image:url(media/b/caffe-riace.webp)"></div><div class="thumb" style="background-image:url(media/b/doc-prayer.webp)"></div><div class="thumb" style="background-image:url(media/b/rap-clarity.webp)"></div><div class="thumb" style="background-image:url(media/b/doc-elders.webp)"></div><div class="thumb" style="background-image:url(media/b/duckhorn.webp)"></div><div class="thumb" style="background-image:url(media/b/rap-children.webp)"></div><div class="thumb" style="background-image:url(media/b/doc-caretaker.webp)"></div><div class="thumb" style="background-image:url(media/b/rap-osint.webp)"></div><div class="thumb" style="background-image:url(media/b/doc-smile.webp)"></div><div class="thumb" style="background-image:url(media/b/rap-brain.webp)"></div></div>
+  <div class="row"><div class="thumb" style="background-image:url(media/b/doc-dome.webp)"></div><div class="thumb" style="background-image:url(media/aio/riace-dining.webp)"></div><div class="thumb" style="background-image:url(media/b/doc-elder.webp)"></div><div class="thumb" style="background-image:url(media/b/rap-greenwash.webp)"></div><div class="thumb" style="background-image:url(media/aio/riace-wine.webp)"></div><div class="thumb" style="background-image:url(media/b/doc-prayer.webp)"></div><div class="thumb" style="background-image:url(media/b/rap-clarity.webp)"></div><div class="thumb" style="background-image:url(media/b/doc-elders.webp)"></div><div class="thumb" style="background-image:url(media/aio/lg-bread.webp)"></div><div class="thumb" style="background-image:url(media/b/rap-children.webp)"></div><div class="thumb" style="background-image:url(media/b/doc-caretaker.webp)"></div><div class="thumb" style="background-image:url(media/b/rap-osint.webp)"></div><div class="thumb" style="background-image:url(media/b/doc-smile.webp)"></div><div class="thumb" style="background-image:url(media/b/rap-brain.webp)"></div><div class="thumb" style="background-image:url(media/b/doc-dome.webp)"></div><div class="thumb" style="background-image:url(media/aio/riace-dining.webp)"></div><div class="thumb" style="background-image:url(media/b/doc-elder.webp)"></div><div class="thumb" style="background-image:url(media/b/rap-greenwash.webp)"></div><div class="thumb" style="background-image:url(media/aio/riace-wine.webp)"></div><div class="thumb" style="background-image:url(media/b/doc-prayer.webp)"></div><div class="thumb" style="background-image:url(media/b/rap-clarity.webp)"></div><div class="thumb" style="background-image:url(media/b/doc-elders.webp)"></div><div class="thumb" style="background-image:url(media/aio/lg-bread.webp)"></div><div class="thumb" style="background-image:url(media/b/rap-children.webp)"></div><div class="thumb" style="background-image:url(media/b/doc-caretaker.webp)"></div><div class="thumb" style="background-image:url(media/b/rap-osint.webp)"></div><div class="thumb" style="background-image:url(media/b/doc-smile.webp)"></div><div class="thumb" style="background-image:url(media/b/rap-brain.webp)"></div></div>
   <div class="row rev">
     <div class="stat"><b>16.4K</b><p>views on the "Trust Fall" culture reel</p></div>
     <div class="stat"><b>93%</b><p>of its viewers were non-followers</p></div>
@@ -530,7 +505,7 @@ section.skills{padding-top:40px}
 
     <article class="case fade" id="documentary">
       <header><h3>Paths Less Travelled</h3><small>Documentary · NUST final-year project</small></header>
-      <p class="role">Produced a 12-minute documentary on the Sikh community in Hassan Abdal, capturing their cultural and spiritual legacy. Nominated for the Gold Medal at NUST for powerful storytelling and visual depth.</p>
+      <p class="role">Produced a 12-minute documentary on the Sikh community in Hassan Abdal, capturing their cultural and spiritual legacy. I handled the entire on-site production single-handedly, from filming to conducting the interviews, and assisted in the edit. Nominated for the Gold Medal at NUST for powerful storytelling and visual depth.</p>
       <div class="film" id="film"><div class="ttl">Paths Less Travelled</div><button class="play" aria-label="Play the documentary"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg></i><span>Watch the film<small>12 min · sound on</small></span></button></div><span class="film-alt">Also on <a href="https://youtu.be/WCAQsdQ4F9k" target="_blank" rel="noopener">YouTube ↗</a></span>
     </article>
 
@@ -572,12 +547,16 @@ section.skills{padding-top:40px}
         <p class="c-kicker"><i></i>Open to marketing, brand and social media roles</p>
         <h2 class="grad">Hiring for<br>marketing?</h2>
         <span class="script c-script">let's talk</span>
+        <a class="cv" href="cv/Dua-e-Zahra-CV.pdf" download aria-label="Download my resume (PDF)">
+          <span class="cv-back"></span>
+          <span class="cv-sheet"><b>Dua-e-Zahra</b><small>Marketing &amp; Creative Strategist</small><u></u><u></u><u></u><u></u><u></u></span>
+          <span class="cv-front"><b>My resume</b><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg></span>
+        </a>
       </div>
       <div class="c-right">
         <a class="c-row" href="mailto:dzara1214@gmail.com"><small>Email</small><b>dzara1214@gmail.com</b><em>↗</em></a>
         <a class="c-row" href="https://www.linkedin.com/in/dua-e-zahra-/" target="_blank" rel="noopener"><small>LinkedIn</small><b>in/dua-e-zahra-</b><em>↗</em></a>
         <div class="c-row static"><small>Based in</small><b>Islamabad, Pakistan</b></div>
-        <a class="btn ghost c-cv" href="cv/Dua-e-Zahra-CV.pdf" download>Download CV <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg></a>
       </div>
     </div>
   </div>
@@ -613,7 +592,7 @@ const KB=[
  {id:'exp',k:['experience','experienced','worked','companies','company','career','background','previous','past','employers','timeline'],p:['where has she worked','where did she work','has she worked','did she work','work history','how much experience','work experience'],
   a:"Her experience so far:<br>• <b>Savvital</b>: Video Content Specialist, May to Oct 2026<br>• <b>AIO</b>: Growth Expert, Oct 2025 to Feb 2026<br>• <b>Rapidev</b>: Marketing Intern, Jun to Aug 2025<br>• <b>Hum TV</b>: Newsroom Intern, Jul to Aug 2024<br>• <b>PTV</b>: Current Affairs and Newsroom Intern, Jul to Aug 2023<br>Ask about any of them for details."},
  {id:'doc',k:['documentary','film','fyp','thesis','sikh','sikhs','gurdwara','hasan','hassan','abdal','gold','medal','paths','travelled'],p:['final year','final-year','top work','best work'],
-  a:"Her final-year documentary, <b>Paths Less Travelled</b>, is a 12-minute film on the Sikh community of Hassan Abdal and their cultural and spiritual legacy. It was nominated for the NUST Gold Medal for its storytelling and visual depth. It's her top work. <a href='#documentary'>Watch it here</a>."},
+  a:"Her final-year documentary, <b>Paths Less Travelled</b>, is a 12-minute film on the Sikh community of Hassan Abdal and their cultural and spiritual legacy. She handled the whole on-site production herself, including the filming and interviews, and assisted in the edit. It was nominated for the NUST Gold Medal for its storytelling and visual depth. It's her top work. <a href='#documentary'>Watch it here</a>."},
  {id:'sav',k:['savvital','reel','reels','vertical','tiktok','instagram','video','videos','testimonial','testimonials','pitch','pitches'],p:['video content'],
   a:"At <b>Savvital</b> (May to Oct 2026) she was the Video Content Specialist and handled visual content end to end: strategy, planning, shooting and editing. She made vertical videos for social media, VP pitches and client testimonials. <a href='#savvital'>See the reels</a>."},
  {id:'trust',k:['trust','fall','best','result','results','numbers','metrics','stats','performance','performing','views','reach','viral','achievement','achievements','impact'],p:['best reel','best performing','top reel'],
