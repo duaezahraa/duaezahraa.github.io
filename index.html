@@ -214,9 +214,6 @@ section{padding:120px 0}
 .more h4{font-family:Unbounded;font-weight:800;font-size:22px;text-transform:uppercase}
 .more small{color:var(--acc);font-size:13px;display:block;margin:6px 0 10px}
 .more p{color:var(--dim);font-size:15px;line-height:1.65}
-.designs{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.designs img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:14px;display:block;transition:transform .35s}
-.designs img:hover{transform:translateY(-6px) rotate(-1deg)}
 
 
 
@@ -330,36 +327,35 @@ html{overflow-x:hidden}
 section.skills{padding-top:40px}
 
 @media(max-width:360px){.feature-copy .pill{letter-spacing:.06em;padding:13px 16px;font-size:12px}}
-.sk-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:54px}
-.sk-card{border:1.5px solid var(--line);border-radius:28px;padding:38px 40px;background:linear-gradient(160deg,rgba(255,255,255,.04),transparent 60%)}
-.sk-card h3{font-family:var(--serif);font-weight:400;font-size:clamp(27px,2.8vw,38px);line-height:1.15;color:var(--cream);margin-bottom:20px}
+.sk-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:54px}
+.sk-card{border:1.5px solid var(--line);border-radius:28px;padding:34px 32px;background:linear-gradient(160deg,rgba(255,255,255,.04),transparent 60%)}
+.sk-card h3{font-family:var(--serif);font-weight:400;font-size:26px;line-height:1.15;color:var(--cream);margin-bottom:20px}
 .sk-card ul{list-style:none}
 .sk-card li{padding:13px 0;border-top:1px solid var(--line);font-size:16px;color:rgba(244,232,225,.8)}
-.rap-media{grid-column:1/-1;display:grid;grid-template-columns:270px minmax(0,1fr);gap:40px;align-items:center;margin-top:4px}
-.rap-media .phone:nth-child(n){position:relative;width:100%;transform:none}
-.snd{position:absolute;right:18px;top:18px;font:500 12.5px Manrope,sans-serif;color:#fff;background:rgba(0,0,0,.6);border:0;border-radius:999px;padding:10px 14px;cursor:pointer}
 @media(max-width:700px){
  .sk-card{padding:24px 22px;border-radius:22px}.sk-grid{grid-template-columns:1fr}
- .more .item{gap:12px}.rap-media{margin-top:16px}.c-row{grid-template-columns:72px minmax(0,1fr) auto}.c-row small{letter-spacing:.1em}
- .rap-media{grid-template-columns:minmax(0,1fr);gap:24px}.rap-media .phone:nth-child(n){max-width:250px;margin:0 auto}.rap-media .designs{gap:8px}
+ .more .item{gap:12px}.c-row{grid-template-columns:72px minmax(0,1fr) auto}.c-row small{letter-spacing:.1em}
+
 }
 .case header{margin-bottom:18px;display:block}
 .case header h3{font-family:Unbounded,sans-serif;font-weight:800;font-size:clamp(26px,3.4vw,44px);line-height:1.05;text-transform:uppercase;letter-spacing:-.02em}
 .case header small{display:block;color:var(--acc);font-size:14px;margin-top:10px}
 .role{max-width:820px;font-size:clamp(16px,1.4vw,18px);line-height:1.75;font-weight:400;color:rgba(244,232,225,.86);margin-bottom:38px}
-.toolline{max-width:1000px;margin:56px auto 0;text-align:center;font-family:var(--serif);font-size:clamp(25px,3.3vw,44px);line-height:1.65;color:rgba(246,231,220,.72)}
-.app{white-space:nowrap;color:var(--cream)}
-.app i{display:inline-grid;place-items:center;width:1.2em;height:1.2em;margin:0 .22em 0 .08em;vertical-align:middle;position:relative;top:-.06em;border-radius:.28em;transition:transform .3s}
-.app:hover i{transform:translateY(-4px) rotate(-6deg)}
-.app img{display:block;width:100%;height:100%;object-fit:contain}
-.app i.lt{background:#fff}.app i.lt img{width:68%;height:68%}
 .deck{text-align:center}
-.dk-stage{--w:270px;position:relative;height:calc(var(--w)*16/9 + 20px);overflow:hidden;margin:0 -44px;touch-action:pan-y;-webkit-mask:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent);mask:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent)}
-.dk{position:absolute;left:50%;top:10px;width:var(--w);aspect-ratio:9/16;margin-left:calc(var(--w)/-2);padding:0;border:1px solid var(--line);border-radius:26px;overflow:hidden;background:#1d1012 center/cover;cursor:pointer;transition:transform .55s cubic-bezier(.2,.7,.2,1),opacity .55s,filter .55s}
+.square .dk-stage{--w:350px;--ar:4/5}
+.square .dk video{object-fit:contain;-webkit-backdrop-filter:blur(22px) brightness(.45);backdrop-filter:blur(22px) brightness(.45)}
+.sk-card .tool-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px 8px;border-top:1px solid var(--line);padding-top:24px}
+.sk-card .tool-grid li{border:0;padding:0;display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;font-size:13.5px;line-height:1.35}
+.tool-grid i{width:52px;height:52px;display:grid;place-items:center;border-radius:13px}
+.tool-grid img{display:block;width:100%;height:100%;object-fit:contain}
+.tool-grid i.lt{background:#fff}.tool-grid i.lt img{width:34px;height:34px}
+.dk-stage{--w:270px;--ar:9/16;position:relative;height:calc(var(--w)/(var(--ar)) + 20px);overflow:hidden;margin:0 -44px;touch-action:pan-y;-webkit-mask:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent);mask:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent)}
+.dk{position:absolute;left:50%;top:10px;width:var(--w);aspect-ratio:var(--ar);margin-left:calc(var(--w)/-2);padding:0;border:1px solid var(--line);border-radius:26px;overflow:hidden;background:#1d1012 center/cover;cursor:pointer;transition:transform .55s cubic-bezier(.2,.7,.2,1),opacity .55s,filter .55s}
 .dk video,.dk img{display:block;width:100%;height:100%;object-fit:cover;pointer-events:none}
 .dk img{object-fit:contain;-webkit-backdrop-filter:blur(22px) brightness(.45);backdrop-filter:blur(22px) brightness(.45)}
 .dk-bar{display:flex;justify-content:center;align-items:center;gap:22px;margin-top:20px}
 .dk-bar button{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:none;color:var(--ink);cursor:pointer;display:grid;place-items:center;transition:.25s}
+.dk-bar .dk-snd{width:auto;padding:0 18px;border-radius:999px;font:500 13.5px Manrope,sans-serif}.dk-snd.off{visibility:hidden}
 .dk-bar button:hover{border-color:var(--blush);color:var(--blush)}
 .dk-bar a{color:var(--acc);font-size:14px;text-decoration:none}.dk-bar a:hover{text-decoration:underline}
 .dk-all{margin-top:18px;padding:12px 22px;font:500 14px Manrope,sans-serif;color:var(--ink);background:none;border:1px solid var(--line);border-radius:999px;cursor:pointer;transition:.25s}
@@ -368,7 +364,9 @@ section.skills{padding-top:40px}
 .deck.all .dk{position:static;width:100%;margin:0;border-radius:18px;transform:none!important;opacity:1!important;filter:none!important;visibility:visible!important}
 .deck.all .dk-bar{display:none}
 #work .more{margin-top:70px}
-@media(max-width:700px){.dk-stage{--w:210px;margin:0 -24px}.deck.all .dk-stage{grid-template-columns:repeat(3,1fr);gap:8px}.deck.all .dk{border-radius:12px}}
+@media(max-width:700px){.dk-stage{--w:210px;margin:0 -24px}.square .dk-stage{--w:240px}.deck.all .dk-stage{grid-template-columns:repeat(3,1fr);gap:8px}.deck.all .dk{border-radius:12px}}
+@media(max-width:1000px){.square .dk-stage{--w:300px}.sk-grid{grid-template-columns:1fr}}
+@media(max-width:700px){.square .dk-stage{--w:240px}}
 </style>
 </head>
 <body>
@@ -437,7 +435,6 @@ section.skills{padding-top:40px}
 <section class="skills" id="skills">
   <div class="wrap">
     <h2 class="sec-title grad center fade">Skills <span class="script">&amp; tools</span></h2>
-    <p class="toolline fade">I edit in <span class="app"><i><img src="media/tools/premiere-pro.svg" alt=""></i>Premiere Pro</span> and <span class="app"><i class="lt"><img src="media/tools/capcut.svg" alt=""></i>CapCut</span>, design in <span class="app"><i><img src="media/tools/photoshop.svg" alt=""></i>Photoshop</span> and <span class="app"><i><img src="media/tools/canva.svg" alt=""></i>Canva</span>, publish through <span class="app"><i class="lt"><img src="media/tools/meta.svg" alt=""></i>Meta Business Suite</span> and keep it all on schedule in <span class="app"><i class="lt"><img src="media/tools/clickup.svg" alt=""></i>ClickUp</span>.</p>
     <div class="sk-grid">
       <div class="sk-card fade">
         <h3>Marketing &amp; growth</h3>
@@ -446,6 +443,10 @@ section.skills{padding-top:40px}
       <div class="sk-card fade">
         <h3>Creative &amp; production</h3>
         <ul><li>Direction and visual storytelling</li><li>Cinematography</li><li>On-site filming</li><li>Editing and post-production</li></ul>
+      </div>
+      <div class="sk-card fade">
+        <h3>Tools</h3>
+        <ul class="tool-grid"><li><i><img src="media/tools/premiere-pro.svg" alt=""></i>Premiere Pro</li><li><i><img src="media/tools/photoshop.svg" alt=""></i>Photoshop</li><li><i><img src="media/tools/canva.svg" alt=""></i>Canva</li><li><i class="lt"><img src="media/tools/capcut.svg" alt=""></i>CapCut</li><li><i class="lt"><img src="media/tools/meta.svg" alt=""></i>Meta Business Suite</li><li><i class="lt"><img src="media/tools/clickup.svg" alt=""></i>ClickUp</li></ul>
       </div>
     </div>
   </div>
@@ -457,7 +458,7 @@ section.skills{padding-top:40px}
 
     <article class="case fade" id="savvital">
       <header><h3>Savvital</h3><small>Video Content Specialist · May – Oct 2026</small></header>
-      <p class="role">I handled visual content end to end: the strategy, the planning, the shoot and the edit. I made vertical videos for social media, VP pitches and client testimonials, and created visuals for the company's brand, culture, recruitment and marketing campaigns.</p>
+      <p class="role">Handled end-to-end visual content, from strategy and planning to shooting, editing and post-production. Produced vertical social content, VP pitches and client testimonials, and created visual assets for the company's brand, culture, recruitment and marketing campaigns.</p>
       <div class="feature">
         <div class="feature-media">
         <div class="iphone" aria-label="Trust Fall reel playing on a phone">
@@ -478,7 +479,7 @@ section.skills{padding-top:40px}
         </div>
         <div class="feature-copy">
           <h4>Trust <span class="script">Fall</span></h4>
-          <p>My best-performing reel, from July 2026: an office-humour skit about the one thing every business wants from its team: people you can depend on. I did the concept, script, shoot and edit.</p>
+          <p>Best-performing reel, July 2026. An office-humour skit about the one thing every business wants from its team: people you can depend on. Concept, script, shoot and edit handled end to end.</p>
           <div class="tiles">
             <div><b>16.4K</b><span>views</span></div>
             <div><b>93%</b><span>non-follower reach</span></div>
@@ -499,9 +500,9 @@ section.skills{padding-top:40px}
 
     <article class="case fade" id="aio">
       <header><h3>AIO</h3><small>Growth Expert · Oct 2025 – Feb 2026</small></header>
-      <p class="role">I handled eight US restaurants. I built the end-to-end marketing strategy and content plan for each one, and worked with the graphic design team to turn raw content into reels and posts ready for social media. I also pitched paid features like CAMP to clients and helped them get started on the platform.</p>
-      <div class="deck" id="deck">
-        <div class="dk-stage" id="dkStage">
+      <p class="role">Handled end-to-end marketing strategy and content planning for eight US restaurants, working with the graphic design team to turn raw content into reels and posts ready for social media. Pitched paid features such as CAMP, secured client adoption and onboarded clients onto the platform.</p>
+      <div class="deck" data-name="AIO">
+        <div class="dk-stage">
           <button type="button" class="dk reel" data-href="https://www.instagram.com/reel/DSF-R91jqKr/" aria-label="Wine pour reel"><video data-src="media/aio/riace-wine.mp4" poster="media/aio/riace-wine.webp" muted loop playsinline preload="none"></video></button>
           <button type="button" class="dk reel" data-href="https://www.instagram.com/reel/DTGRoyIEy3d/" aria-label="Storefront reel"><video data-src="media/aio/lg-welcome.mp4" poster="media/aio/lg-welcome.webp" muted loop playsinline preload="none"></video></button>
           <button type="button" class="dk post" data-href="https://www.instagram.com/p/DTLbKaQAYPY/" aria-label="“Layers of perfection” post" style="background-image:url(media/aio/lg-layers.webp)"><img src="media/aio/lg-layers.webp" alt="" loading="lazy" decoding="async"></button>
@@ -519,21 +520,38 @@ section.skills{padding-top:40px}
           <button type="button" class="dk post" data-href="https://www.instagram.com/p/DSfpo-PlK0F/" aria-label="Scan-to-order post" style="background-image:url(media/aio/lg-scan.webp)"><img src="media/aio/lg-scan.webp" alt="" loading="lazy" decoding="async"></button>
           <button type="button" class="dk post" data-href="https://www.instagram.com/p/DS7-YQpj5-L/" aria-label="Beach and breeze post" style="background-image:url(media/aio/lg-beach-post.webp)"><img src="media/aio/lg-beach-post.webp" alt="" loading="lazy" decoding="async"></button>
         </div>
-        <div class="dk-bar"><button type="button" id="dkPrev" aria-label="Previous piece"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button><a id="dkLink" target="_blank" rel="noopener">View on Instagram ↗</a><button type="button" id="dkNext" aria-label="Next piece"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
-        <button type="button" class="dk-all" id="dkAll" aria-expanded="false">See all 16</button>
+        <div class="dk-bar"><button type="button" data-dk="prev" aria-label="Previous piece"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button><a data-dk="link" target="_blank" rel="noopener">View on Instagram ↗</a><button type="button" data-dk="next" aria-label="Next piece"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
+        <button type="button" class="dk-all" data-dk="all" aria-expanded="false">See all 16</button>
       </div>
     </article>
 
     <article class="case fade" id="documentary">
       <header><h3>Paths Less Travelled</h3><small>Documentary · NUST final-year project</small></header>
-      <p class="role">I directed and produced this 12-minute film on the Sikh community of Hasan Abdal, their faith, daily life and cultural legacy. I did the research, arranged the permissions, ran the interviews and worked the camera. It was nominated for the NUST Gold Medal for best final-year project.</p>
+      <p class="role">Produced a 12-minute documentary on the Sikh community in Hassan Abdal, capturing their cultural and spiritual legacy. Nominated for the Gold Medal at NUST for powerful storytelling and visual depth.</p>
       <div class="film" id="film"><div class="ttl">Paths Less Travelled</div><button class="play" aria-label="Play the documentary"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg></i><span>Watch the film<small>12 min · sound on</small></span></button></div><span class="film-alt">Also on <a href="https://youtu.be/WCAQsdQ4F9k" target="_blank" rel="noopener">YouTube ↗</a></span>
     </article>
 
     <article class="case fade" id="rapidev">
       <header><h3>Rapidev</h3><small>Marketing Intern · Jun – Aug 2025</small></header>
-      <p class="role">I handled graphic design, copywriting and social media marketing. That meant informational posts, content about the company's products and services for brands like 3POL and OwlSense, and culture content like this skit.</p>
-      <div class="rap-media"><figure class="phone"><video id="rapVideo" data-src="media/rapidev-skit.mp4" poster="media/rapidev-skit.webp" muted loop playsinline preload="none" class="lazyv"></video><button type="button" class="snd" id="rapSound" aria-pressed="false">Sound on</button><figcaption>“See you tomorrow” office skit</figcaption></figure><div class="designs"><img loading="lazy" decoding="async" src="media/m/rap-children.webp" alt="3POL post: children are most affected by smog"><img loading="lazy" decoding="async" src="media/m/rap-brain.webp" alt="3POL post: air pollution weighs on minds"><img loading="lazy" decoding="async" src="media/m/rap-greenwash.webp" alt="3POL post: greenwashing"><img loading="lazy" decoding="async" src="media/m/rap-osint.webp" alt="OwlSense post: how leading brands use OSINT"><img loading="lazy" decoding="async" src="media/m/rap-clarity.webp" alt="OwlSense post: your dose of digital clarity"><img loading="lazy" decoding="async" src="media/m/rap-plastic.webp" alt="3POL post: it's only one plastic bag"></div></div>
+      <p class="role">Executed content strategies, copywriting, editing and scheduling to enhance engagement, and created brand-aligned graphics to strengthen social media presence. The work covered informational, product, service and company culture content.</p>
+      <div class="deck square" data-name="Rapidev">
+        <div class="dk-stage">
+          <button type="button" class="dk reel" aria-label="Culture reel: see you tomorrow" style="background-image:url(media/rapidev-skit.webp)"><video data-src="media/rapidev-skit.mp4" poster="media/rapidev-skit.webp" muted loop playsinline preload="none"></video></button>
+          <button type="button" class="dk post" aria-label="3POL post: climate change, children on the front line"><img src="media/rapidev/climate-change.webp" alt="" loading="lazy" decoding="async"></button>
+          <button type="button" class="dk post" aria-label="OwlSense post: your dose of digital clarity"><img src="media/rapidev/digital-clarity.webp" alt="" loading="lazy" decoding="async"></button>
+          <button type="button" class="dk post" aria-label="3POL post: just because you can't see it doesn't mean it's clean"><img src="media/rapidev/clean-air.webp" alt="" loading="lazy" decoding="async"></button>
+          <button type="button" class="dk post" aria-label="OwlSense post: fake news can move markets"><img src="media/rapidev/fake-news.webp" alt="" loading="lazy" decoding="async"></button>
+          <button type="button" class="dk post" aria-label="3POL product post: noiseless fan"><img src="media/rapidev/noiseless-fan.webp" alt="" loading="lazy" decoding="async"></button>
+          <button type="button" class="dk post" aria-label="OwlSense post: how leading brands use OSINT"><img src="media/rapidev/osint.webp" alt="" loading="lazy" decoding="async"></button>
+          <button type="button" class="dk post" aria-label="3POL post: air pollution weighs on minds"><img src="media/rapidev/air-pollution.webp" alt="" loading="lazy" decoding="async"></button>
+          <button type="button" class="dk post" aria-label="OwlSense product post: introducing AI-OS"><img src="media/rapidev/ai-os.webp" alt="" loading="lazy" decoding="async"></button>
+          <button type="button" class="dk post" aria-label="3POL post: 3POL does not greenwash"><img src="media/rapidev/greenwash.webp" alt="" loading="lazy" decoding="async"></button>
+          <button type="button" class="dk post" aria-label="Campaign post: children are most affected"><img src="media/rapidev/children.webp" alt="" loading="lazy" decoding="async"></button>
+          <button type="button" class="dk post" aria-label="3POL post: it's only one plastic bag"><img src="media/rapidev/plastic-bag.webp" alt="" loading="lazy" decoding="async"></button>
+        </div>
+        <div class="dk-bar"><button type="button" data-dk="prev" aria-label="Previous piece"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button><button type="button" class="dk-snd" data-dk="sound" aria-pressed="false">Sound on</button><button type="button" data-dk="next" aria-label="Next piece"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
+        <button type="button" class="dk-all" data-dk="all" aria-expanded="false">See all 12</button>
+      </div>
     </article>
 
     <div class="more">
@@ -591,8 +609,8 @@ const KB=[
   a:"Yes, she's open to marketing roles: social media, digital marketing, brand, content strategy and creative strategy, at executive or associate level. She's based in Islamabad, Pakistan. The quickest way to reach her is "+MAIL+"."},
  {id:'exp',k:['experience','experienced','worked','companies','company','career','background','previous','past','employers','timeline'],p:['where has she worked','where did she work','has she worked','did she work','work history','how much experience','work experience'],
   a:"Her experience so far:<br>• <b>Savvital</b>: Video Content Specialist, May to Oct 2026<br>• <b>AIO</b>: Growth Expert, Oct 2025 to Feb 2026<br>• <b>Rapidev</b>: Marketing Intern, Jun to Aug 2025<br>• <b>Hum TV</b>: Newsroom Intern, Jul to Aug 2024<br>• <b>PTV</b>: Current Affairs and Newsroom Intern, Jul to Aug 2023<br>Ask about any of them for details."},
- {id:'doc',k:['documentary','film','fyp','thesis','sikh','sikhs','gurdwara','hasan','abdal','gold','medal','paths','travelled'],p:['final year','final-year','top work','best work'],
-  a:"Her final-year documentary, <b>Paths Less Travelled</b>, is a 12-minute film on the Sikh community of Hasan Abdal and their cultural and spiritual legacy. It was nominated for the NUST Gold Medal for its storytelling and visual depth. It's her top work. <a href='#documentary'>Watch it here</a>."},
+ {id:'doc',k:['documentary','film','fyp','thesis','sikh','sikhs','gurdwara','hasan','hassan','abdal','gold','medal','paths','travelled'],p:['final year','final-year','top work','best work'],
+  a:"Her final-year documentary, <b>Paths Less Travelled</b>, is a 12-minute film on the Sikh community of Hassan Abdal and their cultural and spiritual legacy. It was nominated for the NUST Gold Medal for its storytelling and visual depth. It's her top work. <a href='#documentary'>Watch it here</a>."},
  {id:'sav',k:['savvital','reel','reels','vertical','tiktok','instagram','video','videos','testimonial','testimonials','pitch','pitches'],p:['video content'],
   a:"At <b>Savvital</b> (May to Oct 2026) she was the Video Content Specialist and handled visual content end to end: strategy, planning, shooting and editing. She made vertical videos for social media, VP pitches and client testimonials. <a href='#savvital'>See the reels</a>."},
  {id:'trust',k:['trust','fall','best','result','results','numbers','metrics','stats','performance','performing','views','reach','viral','achievement','achievements','impact'],p:['best reel','best performing','top reel'],
@@ -675,23 +693,24 @@ v.querySelector('source').addEventListener('error',fallback);v.addEventListener(
 (function(){const vo=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){if(v.dataset.src&&!v.src){v.src=v.dataset.src}const p=v.play();p&&p.catch(()=>{})}else v.pause()}),{rootMargin:'200px'});
 document.querySelectorAll('video.lazyv,#tfVideo').forEach(v=>vo.observe(v))})();
 
-// AIO deck: the centre piece plays, its neighbours peek out on each side.
-(function(){const $=id=>document.getElementById(id),deck=$('deck'),stage=$('dkStage'),cards=[...stage.children],N=cards.length;
-let cur=0,seen=false,x0=null,moved=false;const all=()=>deck.classList.contains('all');
+// Swipeable decks (AIO, Rapidev): the centre piece plays, its neighbours peek out on each side.
+document.querySelectorAll('.deck').forEach(deck=>{const q=k=>deck.querySelector('[data-dk='+k+']'),stage=deck.querySelector('.dk-stage'),cards=[...stage.children],N=cards.length,link=q('link'),snd=q('sound');
+let cur=0,seen=false,x0=null,moved=false;const all=()=>deck.classList.contains('all'),vid=()=>cards[cur].querySelector('video');
+function sound(){if(!snd)return;const v=vid(),on=!!v&&!v.muted;snd.classList.toggle('off',!v);snd.textContent=on?'Sound off':'Sound on';snd.setAttribute('aria-pressed',on)}
 function draw(){cards.forEach((c,i)=>{let d=(i-cur+N)%N;if(d>N/2)d-=N;const a=Math.abs(d),s=c.style;
   s.transform='translateX('+(d*78)+'%) scale('+(1-Math.min(a,3)*.14)+') rotate('+(Math.max(-3,Math.min(3,d))*2)+'deg)';s.zIndex=9-Math.min(a,9);s.opacity=a>3?0:1;s.visibility=a>3?'hidden':'visible';s.filter=a?'brightness('+(a===1?.6:.4)+')':'none';
-  const v=c.querySelector('video');if(v){if(!d&&seen&&!all()){if(!v.src)v.src=v.dataset.src;v.play().catch(()=>{})}else if(v.src){v.removeAttribute('src');v.load()}}
+  const v=c.querySelector('video');if(v){if(!d&&seen&&!all()){if(!v.src)v.src=v.dataset.src;v.play().catch(()=>{})}else if(v.src){v.muted=true;v.removeAttribute('src');v.load()}}
   c.tabIndex=all()||!d?0:-1;c.toggleAttribute('aria-current',!d)});
- $('dkLink').href=cards[cur].dataset.href}
+ if(link)link.href=cards[cur].dataset.href;sound()}
 const go=i=>{cur=(i+N)%N;draw()};
-function setAll(on){deck.classList.toggle('all',on);$('dkAll').textContent=on?'Show less':'See all 16';$('dkAll').setAttribute('aria-expanded',on);draw()}
-cards.forEach((c,i)=>c.addEventListener('click',()=>{if(moved)return;if(all()){setAll(false);go(i);deck.scrollIntoView({block:'center'})}else if(i===cur)window.open(c.dataset.href,'_blank','noopener');else go(i)}));
-$('dkPrev').onclick=()=>go(cur-1);$('dkNext').onclick=()=>go(cur+1);$('dkAll').onclick=()=>setAll(!all());
+function setAll(on){deck.classList.toggle('all',on);q('all').textContent=on?'Show less':'See all '+N;q('all').setAttribute('aria-expanded',on);draw()}
+const toggle=()=>{const v=vid();if(!v)return;v.muted=!v.muted;v.play().catch(()=>{});sound()};
+cards.forEach((c,i)=>c.addEventListener('click',()=>{if(moved)return;if(all()){setAll(false);go(i);deck.scrollIntoView({block:'center'})}else if(i!==cur)go(i);else if(c.dataset.href)window.open(c.dataset.href,'_blank','noopener');else toggle()}));
+q('prev').onclick=()=>go(cur-1);q('next').onclick=()=>go(cur+1);q('all').onclick=()=>setAll(!all());if(snd)snd.onclick=toggle;
 stage.addEventListener('pointerdown',e=>{x0=e.clientX;moved=false});
 addEventListener('pointerup',e=>{if(x0===null)return;const dx=e.clientX-x0;x0=null;if(!all()&&Math.abs(dx)>35){moved=true;go(cur+(dx<0?1:-1))}});
 addEventListener('pointercancel',()=>{x0=null});
-new IntersectionObserver(es=>{seen=es[es.length-1].isIntersecting;draw()},{rootMargin:'100px'}).observe(stage);draw()})();
-(function(){const v=document.getElementById('rapVideo'),b=document.getElementById('rapSound');b.onclick=()=>{v.muted=!v.muted;b.textContent=v.muted?'Sound on':'Sound off';b.setAttribute('aria-pressed',!v.muted);if(!v.muted)v.play().catch(()=>{})}})();
+new IntersectionObserver(es=>{seen=es[es.length-1].isIntersecting;draw()},{rootMargin:'100px'}).observe(stage);draw()});
 
 (function(){const strip=document.querySelector('.strip');if(!strip)return;strip.classList.add('js');
 const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
