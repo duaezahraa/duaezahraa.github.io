@@ -201,13 +201,6 @@ section{padding:120px 0}
 @media(max-width:700px){.film{aspect-ratio:4/3;border-radius:16px}.film::after{background:linear-gradient(180deg,rgba(0,0,0,.7),transparent 45%,rgba(0,0,0,.7))}.film .ttl{left:20px;top:20px;font-size:24px;max-width:80%}.film .play{left:20px;bottom:20px;gap:12px;font-size:12.5px}.film .play i{width:54px;height:54px}.film .play i svg{width:18px;height:18px}}
 .film .play:hover i{transform:scale(1.1)}
 
-.phones{display:flex;gap:20px;justify-content:center;align-items:flex-end;padding:20px 0 10px}
-.phone{width:190px;border-radius:34px;padding:8px;background:#000;border:1px solid var(--line);box-shadow:0 30px 60px -30px var(--acc);transition:transform .45s}
-.phone:nth-child(odd){transform:translateY(28px) rotate(-3deg)}
-.phone:nth-child(even){transform:rotate(2.5deg)}
-.phone:hover{transform:translateY(-10px) rotate(0) scale(1.03)}
-.phone video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:27px;background:#222}
-.phone figcaption{color:var(--dim);font-size:12.5px;text-align:center;padding:9px 4px 3px}
 
 .more{max-width:1180px;margin:0 auto}
 .more .item{display:grid;grid-template-columns:1fr 1.3fr;gap:40px;padding:34px 0;border-top:1px solid var(--line);align-items:center}
@@ -221,11 +214,11 @@ section.contact{text-align:center;padding:150px 0 130px;background:radial-gradie
 .btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
 footer{padding:28px 110px 28px 48px;border-top:1px solid var(--line);display:flex;justify-content:space-between;font-size:12px;color:var(--dim);flex-wrap:wrap;gap:10px}
 
-@media(max-width:900px){.phones{flex-wrap:wrap}.phone{width:30%}.phone:nth-child(n){transform:none}.more .item{grid-template-columns:1fr}}
+@media(max-width:900px){.more .item{grid-template-columns:1fr}}
 @media(max-width:700px){
  .wrap{padding:0 20px}
  .case{padding:24px;border-radius:26px}
- .tiles{grid-template-columns:1fr}.phone{width:46%}
+ .tiles{grid-template-columns:1fr}
  .thumb{height:220px}.thumb.v{width:124px}.thumb.p{width:176px}.thumb.w{width:344px}
  section{padding:80px 0}}
 
@@ -286,7 +279,6 @@ footer a{color:var(--dim);text-decoration:none}footer a:hover{color:var(--acc)}
 .feature-copy>p{color:var(--dim);font-size:15.5px;line-height:1.7;max-width:520px}
 .feature-copy .tiles{margin:26px 0 0}
 .feature-copy .pill{margin-top:22px}
-.phones-label{text-align:center;color:var(--dim);font-size:12px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:6px}
 @media(max-width:900px){.feature{grid-template-columns:1fr;padding:20px;gap:30px}.feature-media{max-width:340px;margin:0 auto;width:100%}}
 
 .feature{grid-template-columns:360px 1fr}
@@ -458,7 +450,7 @@ section.skills{padding-top:40px}
 
     <article class="case fade" id="savvital">
       <header><h3>Savvital</h3><small>Video Content Specialist · May – Oct 2026</small></header>
-      <p class="role">Handled Savvital's visual content end to end, from strategy and scripting to shooting, editing and post-production. Produced vertical social content, VP pitches and client testimonials, and created visual assets for brand, culture, recruitment and marketing campaigns. My top reel reached 16.4K views, about 6x the account's follower count, with 93% non-follower reach.</p>
+      <p class="role">Handled Savvital's visual content end to end, from strategy and scripting to shooting, editing and post-production. Produced vertical social content, VP pitches and client testimonials, and created visual assets for brand, culture, recruitment and marketing campaigns. During this time, Savvital's social channels gained followers and wider reach on their visual content.</p>
       <div class="feature">
         <div class="feature-media">
         <div class="iphone" aria-label="Trust Fall reel playing on a phone">
@@ -485,16 +477,27 @@ section.skills{padding-top:40px}
             <div><b>93%</b><span>non-follower reach</span></div>
             <div><b>129</b><span>shares</span></div>
           </div>
-          <p class="note">About 5× the reach of Savvital's best case-study post. Figures from Savvital's Instagram insights; follower count as of December 2026.</p>
+          <p class="note">About 5× the reach of Savvital's best case-study post. Figures from Savvital's Instagram insights.</p>
           <a class="pill" href="https://www.instagram.com/reel/DbgHLDjth5s/" target="_blank" rel="noopener">Watch on Instagram ↗</a>
         </div>
       </div>
-      <div class="phones">
-        <figure class="phone"><video data-src="media/wheres-mo.mp4" poster="media/wheres-mo.webp" muted loop playsinline preload="none" class="lazyv"></video><figcaption>“Where's Mo?” office skit</figcaption></figure>
-        <figure class="phone"><video data-src="media/warda.mp4" poster="media/warda.webp" muted loop playsinline preload="none" class="lazyv"></video><figcaption>Cyber attacks on small businesses, explainer</figcaption></figure>
-        <figure class="phone"><video data-src="media/mo-realization.mp4" poster="media/mo-realization.webp" muted loop playsinline preload="none" class="lazyv"></video><figcaption>“The biggest realization for growing businesses”, leadership reel</figcaption></figure>
-        <figure class="phone"><video data-src="media/knock.mp4" poster="media/knock.webp" muted loop playsinline preload="none" class="lazyv"></video><figcaption>“Run, knock the door” culture skit</figcaption></figure>
-        <figure class="phone"><video data-src="media/zoya.mp4" poster="media/zoya.webp" muted loop playsinline preload="none" class="lazyv"></video><figcaption>Hiring through a VA company, skit</figcaption></figure>
+      <div class="deck" data-name="Savvital">
+        <div class="dk-stage">
+          <button type="button" class="dk reel" aria-label="“Caught watching” culture series"><video data-src="media/savvital/caught-watching.mp4" poster="media/savvital/caught-watching.webp" muted loop playsinline preload="none"></video></button>
+          <button type="button" class="dk reel" aria-label="Cybersecurity explainer"><video data-src="media/savvital/cybersecurity.mp4" poster="media/savvital/cybersecurity.webp" muted loop playsinline preload="none"></video></button>
+          <button type="button" class="dk reel" aria-label="The biggest realization for growing businesses, leadership reel"><video data-src="media/savvital/mo-realization.mp4" poster="media/savvital/mo-realization.webp" muted loop playsinline preload="none"></video></button>
+          <button type="button" class="dk reel" aria-label="Office humour skit"><video data-src="media/savvital/abduction.mp4" poster="media/savvital/abduction.webp" muted loop playsinline preload="none"></video></button>
+          <button type="button" class="dk reel" aria-label="Meet the experts behind Career Launchpad"><video data-src="media/savvital/trainers.mp4" poster="media/savvital/trainers.webp" muted loop playsinline preload="none"></video></button>
+          <button type="button" class="dk reel" aria-label="“Where’s Mo?” office skit"><video data-src="media/savvital/wheres-mo.mp4" poster="media/savvital/wheres-mo.webp" muted loop playsinline preload="none"></video></button>
+          <button type="button" class="dk reel" aria-label="Marketing advice reel"><video data-src="media/savvital/niche.mp4" poster="media/savvital/niche.webp" muted loop playsinline preload="none"></video></button>
+          <button type="button" class="dk reel" aria-label="“Run, knock the door” culture skit"><video data-src="media/savvital/knock.mp4" poster="media/savvital/knock.webp" muted loop playsinline preload="none"></video></button>
+          <button type="button" class="dk reel" aria-label="Legal support explainer"><video data-src="media/savvital/legal.mp4" poster="media/savvital/legal.webp" muted loop playsinline preload="none"></video></button>
+          <button type="button" class="dk reel" aria-label="Hiring through a VA company, skit"><video data-src="media/savvital/zoya.mp4" poster="media/savvital/zoya.webp" muted loop playsinline preload="none"></video></button>
+          <button type="button" class="dk reel" aria-label="Business explainer"><video data-src="media/savvital/amna.mp4" poster="media/savvital/amna.webp" muted loop playsinline preload="none"></video></button>
+          <button type="button" class="dk reel" aria-label="Cyber attacks on small businesses, explainer"><video data-src="media/savvital/warda.mp4" poster="media/savvital/warda.webp" muted loop playsinline preload="none"></video></button>
+        </div>
+        <div class="dk-bar"><button type="button" data-dk="prev" aria-label="Previous piece"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button><button type="button" class="dk-snd" data-dk="sound" aria-pressed="false">Sound on</button><button type="button" data-dk="next" aria-label="Next piece"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
+        <button type="button" class="dk-all" data-dk="all" aria-expanded="false">See all 12</button>
       </div>
     </article>
 
